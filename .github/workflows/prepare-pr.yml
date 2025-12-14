@@ -1,0 +1,63 @@
+name: Prepare PR
+
+on:
+  pull_request:
+    branches:
+      - development
+
+env:
+  REACT_APP_ADMIN_BACKEND_URL: https://dev.digitrad.trade/_api/admin
+  REACT_APP_INTERNAL_BACKEND_URL: https://dev.digitrad.trade/_api/internal
+  REACT_APP_CURRENCY_BACKEND_URL: https://dev.digitrad.trade/_api/currency
+  REACT_APP_SHOW_API_DEBUG: false
+  REACT_APP_ENV_SHORT_NAME: dev
+
+jobs:
+  test_and_preview:
+    name: Test and Preview
+    runs-on: ubuntu-latest
+    steps:
+      - name: 'Create app token'
+        id: generate-token
+        uses: actions/create-github-app-token@v1
+        with:
+          app-id: ${{ vars.VERSION_UPGRADER_APP_ID }}
+          private-key: ${{ secrets.VERSION_UPGRADER_PRIVATE_KEY }}
+          owner: standage-jp
+
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          token: ${{ steps.generate-token.outputs.token }}
+
+      - name: Use Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'yarn'
+          registry-url: 'https://npm.pkg.github.com'
+          scope: '@standage-jp'
+
+      - name: Check & install packages
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          FORBIDDEN_LOCKFILE=package-lock.json
+          if [ -f $FORBIDDEN_LOCKFILE ]
+          then
+            echo "$FORBIDDEN_LOCKFILE found (please remove it, we are using yarn!)"
+            exit 1
+          fi
+
+          # Because we are installing backend SDKs from the private GitHub registry, we need to replace the default GitHub URL with the one that includes the token
+          git config --global --add url."https://${{ steps.generate-token.outputs.app-slug }}:${{ steps.generate-token.outputs.token }}@github.com/".insteadOf "https://github.com/"
+
+          yarn install --frozen-lockfile
+
+      - name: Run tests
+        run: |
+          yarn format
+          yarn lint
+
+          # TODO: enable component tests when they can be run reliably
+          # yarn test

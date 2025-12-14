@@ -1,0 +1,135 @@
+name: deployment
+on:
+  push:
+    branches:
+      - 'development'
+      - 'staging'
+      - 'demo'
+      - 'production'
+
+env:
+  RESOURCE_NAME_PREFIX: int-web
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref_name }}
+
+jobs:
+  set_env_vars:
+    runs-on: ubuntu-latest
+    outputs:
+      DEPLOYMENT_SERVICE_ACCOUNT: ${{ steps.set_env_vars.outputs.DEPLOYMENT_SERVICE_ACCOUNT }}
+      WORKLOAD_IDP_SECRET_NAME: ${{ steps.set_env_vars.outputs.WORKLOAD_IDP_SECRET_NAME }}
+      BUCKET_NAME: ${{ steps.set_env_vars.outputs.BUCKET_NAME }}
+      ENV_VARS: ${{ steps.set_env_vars.outputs.ENV_VARS }}
+
+    steps:
+      - name: 'Checkout'
+        uses: actions/checkout@v4
+
+      - name: 'Set branch specific env vars'
+        id: set_env_vars
+        run: |
+          if [ ${{ github.ref_name }} == development ]
+          then
+            ENV_SHORT_NAME=dev
+            PROJECT_ID_PREFIX=dev
+            ENV_VARS_ARR=(
+              REACT_APP_BACKEND_URL=https://dev.digitrad.trade/_api
+              REACT_APP_ADMIN_BACKEND_URL=https://dev.digitrad.trade/_api/admin
+              REACT_APP_INTERNAL_BACKEND_URL=https://dev.digitrad.trade/_api/internal
+              REACT_APP_SUPPORT_BACKEND_URL=https://dev.digitrad.trade/_api/support
+              REACT_APP_CURRENCY_BACKEND_URL=https://dev.digitrad.trade/_api/currency
+              REACT_APP_ADMIN_FRONTEND_URL=https://dev.digitrad.trade/admin
+              REACT_APP_EVENT_BACKEND_URL=https://dev.digitrad.trade/_api/event
+              REACT_APP_FILE_BACKEND_URL=https://dev.digitrad.trade/_api/file
+              REACT_APP_STANDAGE_COMPANY_UUID=512d953c-3715-4a1f-b88d-db6d9bd2f49e
+              REACT_APP_STANDAGE_COMPANY_SID=ghvQNYBc
+              REACT_APP_EVENT_MAINTENANCE_CHANNEL_ID=3101
+              REACT_APP_EVENT_OTHER_INFO_CHANNEL_ID=3102
+            )
+          elif [ ${{ github.ref_name }} == staging ]
+          then
+            ENV_SHORT_NAME=stg
+            PROJECT_ID_PREFIX=stg
+            PROJECT_ID_SUFFIX=-367206
+            ENV_VARS_ARR=(
+              REACT_APP_BACKEND_URL=https://stg.digitrad.trade/_api
+              REACT_APP_ADMIN_BACKEND_URL=https://stg.digitrad.trade/_api/admin
+              REACT_APP_INTERNAL_BACKEND_URL=https://stg.digitrad.trade/_api/internal
+              REACT_APP_SUPPORT_BACKEND_URL=https://stg.digitrad.trade/_api/support
+              REACT_APP_CURRENCY_BACKEND_URL=https://stg.digitrad.trade/_api/currency
+              REACT_APP_ADMIN_FRONTEND_URL=https://stg.digitrad.trade/admin
+              REACT_APP_EVENT_BACKEND_URL=https://stg.digitrad.trade/_api/event
+              REACT_APP_FILE_BACKEND_URL=https://stg.digitrad.trade/_api/file
+              REACT_APP_STANDAGE_COMPANY_UUID=f71d7f6c-c242-4014-80c9-04dbe907d1d6
+              REACT_APP_STANDAGE_COMPANY_SID=5ZrmXRlL
+              REACT_APP_EVENT_MAINTENANCE_CHANNEL_ID=1391
+              REACT_APP_EVENT_OTHER_INFO_CHANNEL_ID=1392
+            )
+          elif [ ${{ github.ref_name }} == demo ]
+          then
+            ENV_SHORT_NAME=demo
+            PROJECT_ID_PREFIX=demo
+            ENV_VARS_ARR=(
+              REACT_APP_BACKEND_URL=https://demo.digitrad.trade/_api
+              REACT_APP_ADMIN_BACKEND_URL=https://demo.digitrad.trade/_api/admin
+              REACT_APP_INTERNAL_BACKEND_URL=https://demo.digitrad.trade/_api/internal
+              REACT_APP_SUPPORT_BACKEND_URL=https://demo.digitrad.trade/_api/support
+              REACT_APP_CURRENCY_BACKEND_URL=https://demo.digitrad.trade/_api/currency
+              REACT_APP_ADMIN_FRONTEND_URL=https://demo.digitrad.trade/admin
+              REACT_APP_EVENT_BACKEND_URL=https://demo.digitrad.trade/_api/event
+              REACT_APP_FILE_BACKEND_URL=https://demo.digitrad.trade/_api/file
+              REACT_APP_STANDAGE_COMPANY_UUID=d0f91768-f0c5-11ee-96c1-42010a8c0009
+              REACT_APP_STANDAGE_COMPANY_SID=3QDIICKX
+              REACT_APP_EVENT_MAINTENANCE_CHANNEL_ID=122
+              REACT_APP_EVENT_OTHER_INFO_CHANNEL_ID=123
+            )
+          elif [ ${{ github.ref_name }} == production ]
+          then
+            ENV_SHORT_NAME=prod
+            PROJECT_ID_PREFIX=production
+            ENV_VARS_ARR=(
+              REACT_APP_BACKEND_URL=https://digitrad.trade/_api
+              REACT_APP_ADMIN_BACKEND_URL=https://digitrad.trade/_api/admin
+              REACT_APP_INTERNAL_BACKEND_URL=https://digitrad.trade/_api/internal
+              REACT_APP_SUPPORT_BACKEND_URL=https://digitrad.trade/_api/support
+              REACT_APP_CURRENCY_BACKEND_URL=https://digitrad.trade/_api/currency
+              REACT_APP_ADMIN_FRONTEND_URL=https://digitrad.trade/admin
+              REACT_APP_EVENT_BACKEND_URL=https://digitrad.trade/_api/event
+              REACT_APP_FILE_BACKEND_URL=https://digitrad.trade/_api/file
+              REACT_APP_STANDAGE_COMPANY_UUID=cea6cc76-c317-4875-8b2f-786739c92876
+              REACT_APP_STANDAGE_COMPANY_SID=Zwhz8Wsp
+              REACT_APP_EVENT_MAINTENANCE_CHANNEL_ID=718
+              REACT_APP_EVENT_OTHER_INFO_CHANNEL_ID=719
+            )
+          fi
+          function join_by {
+            local d=${1-} f=${2-}
+            if shift 2; then
+              printf %s "$f" "${@/#/$d}"
+            fi
+          }
+          PROJECT_ID=digitrad-ver2-$PROJECT_ID_PREFIX$PROJECT_ID_SUFFIX
+          NAME_PREFIX=$ENV_SHORT_NAME-$RESOURCE_NAME_PREFIX
+          ENV_SHORT_NAME_UPPER=$(echo $ENV_SHORT_NAME | tr '[:lower:]' '[:upper:]')
+          ENV_VARS_ARR+=(
+            REACT_APP_ENV_SHORT_NAME=$ENV_SHORT_NAME
+          )
+
+          # Set output variables
+          echo "DEPLOYMENT_SERVICE_ACCOUNT=$NAME_PREFIX-web-deploy@$PROJECT_ID.iam.gserviceaccount.com" >> $GITHUB_OUTPUT
+          echo "WORKLOAD_IDP_SECRET_NAME=${ENV_SHORT_NAME_UPPER}_WORKLOAD_IDENTITY_PROVIDER" >> $GITHUB_OUTPUT
+          echo "BUCKET_NAME=$NAME_PREFIX-fe" >> $GITHUB_OUTPUT
+          echo "ENV_VARS=$(join_by "@@" "${ENV_VARS_ARR[@]}")" >> $GITHUB_OUTPUT
+
+  deploy:
+    needs: [set_env_vars]
+    uses: standage-jp/digitrad-common-workflows/.github/workflows/frontend-deployment-v1.yaml@main
+    with:
+      deployment_service_account: ${{ needs.set_env_vars.outputs.DEPLOYMENT_SERVICE_ACCOUNT }}
+      bucket_name: ${{ needs.set_env_vars.outputs.BUCKET_NAME }}
+      env_vars: ${{ needs.set_env_vars.outputs.ENV_VARS }}
+      version_upgrader_app_id: ${{ vars.VERSION_UPGRADER_APP_ID }}
+    secrets:
+      workload_identity_provider: ${{ secrets[needs.set_env_vars.outputs.WORKLOAD_IDP_SECRET_NAME] }}
+      version_upgrader_private_key: ${{ secrets.VERSION_UPGRADER_PRIVATE_KEY }}

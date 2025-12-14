@@ -1,0 +1,6 @@
+export { default as HomePage } from './Home'
+export { default as DashboardPage } from './Dashboard'
+export { default as CompanyPage } from './Company'
+export { default as UserPage } from './Users'
+export { default as SupportTicketPage } from './SupportTicket'
+export { default as SupportArticlePage } from './SupportArticle'

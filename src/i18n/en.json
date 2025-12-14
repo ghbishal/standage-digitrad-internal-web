@@ -1,0 +1,923 @@
+{
+	"common": {
+		"login": "Login",
+		"language": "Language",
+		"menu_user": "User Menu",
+		"menu_logout": "Logout",
+		"cancel": "Cancel",
+		"create": "Create",
+		"confirm": "Confirm",
+		"warning": "Warning",
+		"edit": "Edit",
+		"loading_more": "Loading More...",
+		"load_more": "Load More...",
+		"search": {
+			"filter": "Filter",
+			"selected": "Selected:",
+			"none": "None",
+			"no_result": "No results matching your query",
+			"try_adjusting": "Try adjusting your search parameters and filtering options"
+		},
+		"preview": "Preview",
+		"draft": "Draft",
+		"released": "Released",
+		"created_date": "Created date",
+		"last_updated_date": "Last updated date",
+		"status": "Status",
+		"placeholder_select": "Select...",
+		"and": "and",
+		"btn_submit": "Submit",
+		"btn_back": "Back"
+	},
+	"layout": {
+		"main": {
+			"sidebar": {
+				"dashboard": "Dashboard",
+				"companies": "Companies",
+				"users": "Users",
+				"ticket": "Support Ticket",
+				"article": "Support Article",
+				"system_notices": "System Notices",
+				"sub_menu": {
+					"ticket_list": "Ticket List",
+					"ticket_new": "New Ticket",
+					"article_list": "Article List",
+					"article_new": "New Article",
+					"maintenance": "Maintenance",
+					"other_notices": "Other Notices"
+				}
+			}
+		}
+	},
+	"dashboard": {
+		"common": {
+			"title": "Dashboard"
+		}
+	},
+	"country": {
+		"common": {
+			"label": "Country"
+		}
+	},
+	"companies": {
+		"common": {
+			"title": "Companies",
+			"reset": "Reset",
+			"refresh": "Refresh",
+			"forwarding": "Forwarding",
+			"payment": "Payment",
+			"boueki_cloud": "Boueki Cloud",
+			"authentication": "Authentication",
+			"internal": "Internal",
+			"add_filter": "Add filter",
+			"company_settings": "Company Settings",
+			"errors": {
+				"company_name_required": "Please enter company name",
+				"company_name_latin": "Only Latin characters allowed",
+				"furigana_name_required": "Please enter Furigana",
+				"postal_code_required": "Please enter postal code",
+				"state_required": "Please enter state",
+				"city_required": "Please enter city",
+				"address_required": "Please enter address",
+				"phone_number_invalid": "Phone number is not valid",
+				"country_required": "Please enter country",
+				"company_short_name_invalid": "Company short name is invalid",
+				"industry_required": "Please enter industry",
+				"size_required": "Please enter size",
+				"qualified_invoice_num_jp_invalid": "Qualified Invoice Issuer Number is invalid."
+			}
+		},
+		"filter": {
+			"heading": "Company Filter",
+			"name": "Search by name"
+		},
+		"list": {
+			"title": "Companies",
+			"add": "Add company",
+			"table": {
+				"name": "Company Name",
+				"native_name": "Company Native Name",
+				"short_name": "Company Short Name",
+				"updated_at": "Last Updated At"
+			}
+		},
+		"add": {
+			"title": "Create Company",
+			"information": "Company Information",
+			"form": {
+				"name": "Company Name",
+				"short_name": "Short Name",
+				"size": "Company Size",
+				"industry": "Industry",
+				"country": "Country",
+				"address": "Company Address",
+				"postal_code": "Postal Code",
+				"state": "State/Prefecture",
+				"city": "City",
+				"address1": "Address 1"
+			},
+			"btn_add": "Add Company"
+		},
+		"general_info": {
+			"title": "General Info",
+			"desc": "General information about the company",
+			"logo": "Company Logo",
+			"company_name": "Company Name",
+			"short_name": "Short Name",
+			"native_name": "Native Name",
+			"furigana_name": "Furigana Name",
+			"address": "Company Address",
+			"country": "Country",
+			"phone_number": "Phone Number",
+			"website": "Company Website",
+			"disabled_at": "Disabled At"
+		},
+		"company_details": {
+			"title": "Company Details",
+			"desc": "Detailed information about the company",
+			"industry": "Industry",
+			"size": "Company Size",
+			"company_capitalization": "Company Capitalization",
+			"corporate_number": "Corporate number",
+			"japan_specific": "Japan specific",
+			"qualified_invoice_issuer_number": "Qualified Invoice Issuer Number"
+		},
+		"forwarding": {
+			"title": "DTG Forwarding",
+			"desc": "DTG Forwarding related settings",
+			"publicly_shown": "Publicly shown in /digitrad",
+			"insurance_type": "Insurance type"
+		},
+		"bank_account": {
+			"title": "Bank Account",
+			"desc": "Bank account information is only visible to {{company}} company",
+			"add_bank_account": "Add Bank Account",
+			"bank_information": "Bank information",
+			"bank": "Bank",
+			"bank_name": "Bank Name",
+			"bank_code": "Bank Code",
+			"branch_information": "Branch information",
+			"branch": "Branch",
+			"branch_name": "Branch Name",
+			"branch_code": "Branch Code",
+			"account_information": "Account information",
+			"account_holder_name": "Account Holder Name",
+			"account_holder_name_kana": "Account Holder Name (Kana)",
+			"account_holder_name_kanji": "Account Holder Name (Kanji)",
+			"account_number": "Account Number",
+			"account_type": "Account Type",
+			"account_type_options": {
+				"futsuu": "Futsuu",
+				"touza": "Touza"
+			},
+			"last_updated_at": "Last updated at",
+			"please_choose_country": "Please choose country",
+			"please_choose_bank_account_type": "Please choose bank account type",
+			"please_enter_bank_name": "Please enter a bank name",
+			"please_enter_bank_code_local": "Please enter a bank code local",
+			"please_enter_branch_name": "Please enter a branch name",
+			"please_enter_branch_code_local": "Please enter a branch code local",
+			"please_enter_account_number": "Please enter an account number",
+			"please_enter_account_holder_name_kana": "Please enter an account holder name (Kana)",
+			"please_enter_account_holder_name_kana_only": "Please enter valid Kana characters only",
+			"please_enter_account_holder_name_kanji": "Please enter an account holder name (Kanji)",
+			"please_enter_account_holder_name_kanji_only": "Please enter valid Kanji characters only",
+			"country_invalid": "Country is invalid",
+			"bank_account_type_invalid": "Bank account type is invalid",
+			"bank_name_invalid": "Bank name is invalid",
+			"bank_code_local_invalid": "Bank code is invalid",
+			"branch_name_invalid": "Branch name is invalid",
+			"branch_code_local_invalid": "Branch code is invalid",
+			"account_number_invalid": "Account number is invalid",
+			"account_holder_name_kana_invalid": "Account holder name (Kana) is invalid",
+			"account_holder_name_kanji_invalid": "Account holder name (Kanji) is invalid"
+		}
+	},
+	"users": {
+		"common": {
+			"user_list": "User List",
+			"title": "Users",
+			"errors": {
+				"lang_required": "Language is required",
+				"email_existed": "An account with this email already exists",
+				"email_valid": "Email is not valid",
+				"first_name_required": "Please enter your first name",
+				"last_name_required": "Please enter your last name",
+				"latin_characters": "Only Latin characters allowed",
+				"email_required": "Please enter your email",
+				"phone_number_required": "Please enter your phone number",
+				"phone_number_invalid": "Phone number is not valid",
+				"password_required": "Please enter your password",
+				"password_min_length": "Password must be at least 6 characters long",
+				"password_reenter_required": "Please reenter your password",
+				"password_confirm_invalid": "Passwords do not match"
+			},
+			"user_settings": "User Settings"
+		},
+		"filter": {
+			"name": "Search by name",
+			"email": "Search by email"
+		},
+		"add": {
+			"form": {
+				"title": "Create user",
+				"login_information": "Login Information",
+				"first_name": "First Name",
+				"last_name": "Last Name",
+				"email": "Email",
+				"phone": "Phone",
+				"password": "Password",
+				"password_confirm": "Confirm Password",
+				"user_information": "User Information",
+				"last_name_native": "Last Name (Native)",
+				"first_name_native": "First Name (Native)",
+				"last_name_furigana": "Last Name (Furigana)",
+				"first_name_furigana": "First Name (Furigana)",
+				"timezone": "Timezone",
+				"country": "Country",
+				"language": "Language",
+				"company": "Company"
+			},
+			"btn_add": "Add User"
+		},
+		"list": {
+			"table": {
+				"first_name": "First Name",
+				"last_name": "Last Name",
+				"email": "Email",
+				"company_name": "Company",
+				"joined_company_at": "Join Company At",
+				"last_login": "Last Login",
+				"last_updated_at": "Last Updated At"
+			}
+		},
+		"basic_setting": {
+			"title": "Basic Settings",
+			"sub_title": "Personal Info",
+			"desc": "Basic information about the user",
+			"avatar": "Avatar",
+			"name": "Name",
+			"first_name": "First Name",
+			"last_name": "Last Name",
+			"first_name_native": "First Name (Native)",
+			"last_name_native": "Last Name (Native)",
+			"first_name_furigana": "First Name (Furigana)",
+			"last_name_furigana": "Last Name (Furigana)",
+			"email": "Email",
+			"phone_number": "Phone Number",
+			"location": "Location",
+			"timezone": "Timezone",
+			"language": "Language",
+			"disabled_at": "Disabled At"
+		},
+		"company_setting": {
+			"title": "Company",
+			"desc": "Company Settings",
+			"company_name": "Company Name",
+			"short_name": "Short Name",
+			"company_address": "Company Address",
+			"phone_number": "Phone Number",
+			"company_website": "Company Website"
+		}
+	},
+	"ticket": {
+		"common": {
+			"title": "Support ticket",
+			"error_loading_ticket": "An error occurred. Could not load the ticket.",
+			"back_to_list": "Back to list",
+			"follow_up": "Follow up",
+			"btn": {
+				"cancel": "Cancel",
+				"create": "Create",
+				"done": "Done",
+				"add": "Add",
+				"update": "Update",
+				"stop_following": "Stop Following"
+			}
+		},
+		"message": {
+			"error": {
+				"empty": "Please enter a message.",
+				"post_length": "The post text is too long ({{messageLength}}/{{maxCharacters}} characters). Please remove {{excessCharacters}} characters.",
+				"attachment_count": "Too many attachments ({{attachmentCount}}/{{maxAttachments}}). Please remove {{excessAttachments}} files.",
+				"attachment_size": "The total file size is too large ({{totalFileSize}}/{{maxFileSize}}). Please remove {{excessSize}}.",
+				"file_selector_attachment_count": "{{attachmentCount}}/{{maxAttachments}} → Please remove {{excessAttachments}} files.",
+				"file_selector_attachment_size": "{{totalFileSize}}/{{maxFileSize}} → Please remove {{excessSize}}."
+			},
+			"confirm": {
+				"stop_following": "Are you sure you want to stop following this ticket"
+			}
+		},
+		"list": {
+			"title": "Ticket List",
+			"create": "Create Ticket",
+			"table": {
+				"ticket_id": "Ticket ID",
+				"requester": "Requester",
+				"project": "Project",
+				"ticket_type": "Ticket type",
+				"title": "Title",
+				"priority": "Priority",
+				"status": "Status",
+				"assignee": "Assignee",
+				"follow_up_date": "Follow-up Date",
+				"lastMessageMainChatTs": "Last Chat Ts",
+				"lastMessageStandageChatTs": "Last Standage Chat Ts",
+				"last_message_main_chat_ts": "Last Chat Ts",
+				"last_message_standage_chat_ts": "Last Standage Chat Ts"
+			}
+		},
+		"filter": {
+			"all": "Select All",
+			"header": {
+				"status": "Filter Status",
+				"project": "Filter Project",
+				"ticket_type": "Filter Ticket Type",
+				"priority": "Filter Priority",
+				"assignee": "Filter Assignee",
+				"requester": "Filter Requester",
+				"other_members": "Filter Other Members"
+			},
+			"title": {
+				"status": "Status",
+				"project": "Project",
+				"ticket_type": "Ticket Type",
+				"priority": "Priority",
+				"assignee": "Assignee",
+				"requester": "Requester",
+				"other_members": "Other Members"
+			},
+			"options": {
+				"ticket_id": "Ticket ID",
+				"title": "Title"
+			},
+			"user_search_placeholder": "Search user by name or email",
+			"search_placeholder": "Search",
+			"filter_placeholder": "Filter",
+			"participating_label": "Only Participating",
+			"invalid_ticket_id": "Please enter in the correct format (8 alphanumeric characters)",
+			"status_not_closed": "Not closed",
+			"no_result": "No Result",
+			"no_result_message": "Try adjusting your filter input"
+		},
+		"add": {
+			"title": "Create a Ticket",
+			"browse_files": "Browse Files",
+			"assign_to_self": "Assign to self",
+			"warning": {
+				"title": "Important Notice",
+				"msg": "Your submitted information and files will be shared in the chat and visible to relevant personnel. Please avoid including sensitive or confidential information."
+			},
+			"btn": {
+				"select_requester": "Select Requester",
+				"change_requester": "Change Requester"
+			},
+			"form": {
+				"title": {
+					"title": "Add a title",
+					"placeholder": "Please add a title",
+					"validation": {
+						"required": "Please input the title.",
+						"max_length": "Title must be within 255 characters."
+					}
+				},
+				"requester": {
+					"validation": {
+						"required": "Please select the requester.",
+						"invalid": "The requester is invalid. Please check."
+					}
+				},
+				"initial_message": {
+					"title": "Message",
+					"placeholder": "Please provide a description related to the issue or requirement.\nDrag and drop files, or click the clip icon to select files for upload. The total file size must not exceed 20MB."
+				},
+				"project": {
+					"title": "Project",
+					"placeholder": "Please select the project"
+				},
+				"ticket_type": {
+					"title": "Ticket Type",
+					"placeholder": "Please select the ticket type",
+					"validation": {
+						"invalid": "Ticket type is invalid. Please check."
+					}
+				},
+				"priority": {
+					"title": "Priority",
+					"placeholder": "Please select the priority"
+				},
+				"memo": {
+					"validation": {
+						"max_length": "Memo must be within 20000 characters."
+					}
+				}
+			},
+			"success": "The ticket has been successfully created",
+			"error": {
+				"no_description": "Please enter the description",
+				"submit_failed": "The registration failed"
+			}
+		},
+		"ticket_detail": {
+			"tab_right": {
+				"tab_external_chat": "External Chat",
+				"tab_internal_chat": "Internal Chat",
+				"tab_details": "Details",
+				"tab_change_log": "Change Log",
+				"page_title_read_mode": "Ticket Details",
+				"page_title_edit_mode": "Edit Ticket",
+				"title": "Title",
+				"status": "Status",
+				"ticket_type": "Ticket Type",
+				"project": "Project",
+				"priority": "Priority"
+			},
+			"tab_left": {
+				"ticket": "Ticket",
+				"ticket_title_placeholder": "The title has not been set yet. Please set it.",
+				"project": "Project",
+				"ticket_type": "Ticket Type",
+				"opened": "Opened",
+				"closed": "Closed",
+				"priority": "Priority",
+				"follow_up": "Followed up by ",
+				"memo_and_follow_up": "Memo & Follow-up Date",
+				"memo": "Memo",
+				"overdue": {
+					"overdue_by": "Overdue by {{time}} {{unit}}",
+					"hours": " hours",
+					"minutes": " minutes",
+					"days": " days",
+					"weeks": " weeks",
+					"week": " week"
+				},
+				"follow_up_date": {
+					"now": "Now",
+					"in": "In {{time}}",
+					"tomorrow_at": "Tomorrow at {{time}}",
+					"custom": "Custom..."
+				},
+				"assign_member": {
+					"requester": "Requester",
+					"assignee": "Assignee",
+					"otherMembers": "Other Members",
+					"unassigned": "Unassigned",
+					"allocation": "Allocation",
+					"assign_to_self": "Assign to self",
+					"change_to_self": "Change to self",
+					"remove_membership": "Remove from Members",
+					"add_more": "Add more",
+					"update": "Update",
+					"update_main_member": "Update main member",
+					"confirm": "Confirm",
+					"do_you_want_to_remove_member": "Do you want to remove this member from the project?",
+					"btn_remove_member": "Remove from Members",
+					"btn_cancel": "Cancel"
+				}
+			},
+			"ticket_modal": {
+				"assign_member": {
+					"header": {
+						"unassigned": "Unassigned",
+						"assign_user": "",
+						"add_member": {
+							"title": "Add member",
+							"description": "Add members to the ticket"
+						},
+						"select_requester": {
+							"title": "Select Requester",
+							"description": "Select requester to the ticket"
+						},
+						"assignee": {
+							"title": "Change Assignee",
+							"description": "Change the assignee of the ticket"
+						},
+						"requester": {
+							"title": "Change Requester",
+							"description": "Change the requester of the ticket"
+						},
+						"otherMembers": {
+							"title": "Change Other Members",
+							"description": "Change the other members of the ticket"
+						}
+					},
+					"body": {
+						"no_user": "No user found matching the search criteria",
+						"no_pic_user": "No assignee user has been added to the ticket.\nPlease add an assignee from the sidebar.",
+						"search_placeholder": "Search user by name or email"
+					},
+					"footer": {
+						"btnOk": "Set"
+					}
+				},
+				"confirm_modal": {
+					"close_ticket_title": "Close ticket as Not Planned",
+					"close_ticket_description": "Are you sure you want to close this ticket?",
+					"confirm_unsaved_changes_title": "Unsaved Changes",
+					"confirm_unsaved_changes_description": "You have unsaved changes. Are you sure you want to leave this page?"
+				}
+			},
+			"title": "Support ticket",
+			"change_log": {
+				"title": "Change Log"
+			}
+		}
+	},
+	"article": {
+		"common": {
+			"title": "Support article",
+			"article_id": "Article ID:",
+			"btn_save": "Save",
+			"btn_cancel": "Cancel",
+			"btn_proceed": "Proceed",
+			"btn_release": "Release",
+			"btn_draft": "Covert as Draft",
+			"btn_save_draft": "Save as Draft",
+			"help_markdown": "Markdown Formatting Help"
+		},
+		"list": {
+			"title": "Article List",
+			"create": "Create Article",
+			"article_id": "Article ID",
+			"article_title": "Title",
+			"lang": "Language",
+			"tags": "Tags",
+			"created_at": "Created On",
+			"add_en": "Add English",
+			"add_ja": "Add Japanese",
+			"switch_en": "Switch to English",
+			"switch_ja": "Switch to Japanese"
+		},
+		"add": {
+			"title": "Create Article",
+			"form": {
+				"title": {
+					"title": "Title",
+					"placeholder": "Please enter a title",
+					"validation": {
+						"required": "Please input the title.",
+						"max": "Title must be within 100 characters."
+					}
+				},
+				"content": {
+					"title": "Write",
+					"placeholder": "Please enter the content",
+					"validation": {
+						"required": "Please input the content."
+					}
+				}
+			},
+			"setting": {
+				"title": "Setting",
+				"language": {
+					"title": "Language",
+					"placeholder": "Please select language",
+					"validation": {
+						"required": "Please select the language."
+					}
+				},
+				"tag": {
+					"title": "Tags",
+					"label": "Select Tags",
+					"placeholder": "Please select tags",
+					"explanation": "1. After typing, press \"Enter\" to add a new tag (in English) or use the matching existing tag.\n2.The warning icon indicates that this tag is missing language versions. Click the content to complete all language versions.\n3.Click the content to edit the tag.",
+					"validation": {
+						"invalid": "Tag is invalid. Please check.",
+						"min": "Please select one or more tags.",
+						"max_length": "Tag name must be within 50 characters.",
+						"alphanumeric_space": "Please enter tag name (English) using only alphanumeric characters and spaces."
+					}
+				}
+			}
+		},
+		"edit": {
+			"title": "Edit Article"
+		},
+		"edit_tag": {
+			"name": "Tag Name(English)",
+			"description": "Tag Description(English)",
+			"form": {
+				"header": {
+					"language": "Language",
+					"name": "Name",
+					"description": "Description"
+				},
+				"name": {
+					"placeholder": "Please enter a name"
+				},
+				"description": {
+					"placeholder": "Please enter a description"
+				}
+			},
+			"validation": {
+				"name": {
+					"required": "Please input the tag name.",
+					"max_length": "Tag name must be within 50 characters.",
+					"alphanumeric_space": "Please enter tag name (English) using only alphanumeric characters and spaces.",
+					"duplicate": "Tag name already exists. Please enter a different name."
+				},
+				"description": {
+					"max_length": "Tag description must be within 100 characters.",
+					"alphanumeric_space": "Please enter tag description (English) using only alphanumeric characters and spaces.",
+					"required_name": "You cannot register with a description only. Please enter the tag name."
+				}
+			}
+		},
+		"change_language": {
+			"add_new_version": "Add {{language}} Version?",
+			"switch_language": "Switch to {{language}} Version?",
+			"warning": "Warning",
+			"warning_message": "Please ensure that your changes have been saved before proceeding."
+		},
+		"new": {
+			"title": "New article"
+		}
+	},
+	"role": {
+		"common": {
+			"title": "Roles",
+			"hint": "User roles related settings",
+			"granted": "Granted",
+			"company_role": "Company Role",
+			"user_role": "User Role",
+			"role_filter": "Role Filter",
+			"not_yet_assigned_to_company": "This user is not yet assigned to a company and cannot have any roles.",
+			"role_cannot_be_granted": "This role cannot be granted to the user because the company does not have the corresponding company role.",
+			"no_user_roles_assigned": "This user has not been assigned any roles. You can hover over this line and click to assign roles.",
+			"no_company_roles_assigned": "This company has not been assigned any roles. You can hover over this line and click to assign roles."
+		},
+		"service": {
+			"all": {
+				"name": "All apps"
+			},
+			"admin": {
+				"name": "Admin portal",
+				"description": "Who: for all DIGITRAD users.\nGoal: manage the user's own personal information, company information, and other users for their own company."
+			},
+			"auth": {
+				"standard": {
+					"name": "Regular",
+					"description": "This role is used to manage features related to bank accounts. Inside, there are admin and standard roles. Admin has the right to add and edit bank accounts, while standard can only view them.",
+					"admin": {
+						"name": "Admin",
+						"description": "Manage bank account and users of their own company."
+					},
+					"standard": {
+						"name": "Regular",
+						"description": "View bank account of their own company."
+					}
+				}
+			},
+			"int": {
+				"name": "Internal portal",
+				"description": "Who: ONLY for STANDAGE personnel, or contractors with limited access.\nGoal: manage all user and company DIGITRAD accounts, create and manage support center tickets and articles, manage maintenance mode for the applications, or send system notices.",
+				"admin": {
+					"name": "Admin",
+					"description": "This role contains high-level management permissions to use administrative features in the Internal Portal.",
+					"admin": {
+						"name": "Admin",
+						"description": "Can use all the features in the Internal Portal."
+					},
+					"fe_tech_support": {
+						"name": "FE Engineer",
+						"description": "Can view and participate all tickets except those with ticketType = Billing or Contract."
+					},
+					"infra_admin": {
+						"name": "Infra",
+						"description": "- Manage Maintenance\n- Manage Other Notices"
+					},
+					"cs_admin": {
+						"name": "Customer Service",
+						"description": "Manage Other Notices"
+					},
+					"be_tech_support": {
+						"name": "BE Engineer",
+						"description": "- Can view and participate all tickets except those with ticketType = Billing or Contract\n- Can see telemetry data in all requests"
+					}
+				}
+			},
+			"fwd": {
+				"name": "DT Forwarding",
+				"description": "Who: for anonymous visitors, or forwarders and shippers who have been granted access.\nGoal: manage and search forwarding rates, request and handle forwarding quotes and booking information.",
+				"forwarder": {
+					"name": "Forwarder",
+					"description": "When this role is set, the company will be treated as a forwarder and will appear as a candidate when the shipper creates a request for quotation.\nUsing the short_name registered at the time of company creation, a company-specific page link will be enabled.",
+					"standard": {
+						"name": "Responder",
+						"description": "- Data import for each rate used in the simple estimate\n- Assignments can be made for requests from requesters\n- Prepared estimate files can be uploaded for submission\n- Save and share booking information when a booking request is received\n- Simple estimate search using your company's rate is possible."
+					}
+				},
+				"standard": {
+					"name": "Shipper",
+					"description": "Once this role is set up, it is treated as a shipper and the requester role can be assigned to a company user.\nIt will be possible to create a request for quotation.",
+					"standard": {
+						"name": "Requester",
+						"description": "- Simplified quotes can be searched and compared.\n- A request for quotation can be created by specifying a forwarder.\n- Chat with the responder of the specified forwarder to select and book quotes."
+					}
+				}
+			},
+			"pmt": {
+				"name": "DT Payment",
+				"description": "Who: for buyers and sellers who have been granted access.\nGoal: manage payment projects to settle trade transactions on the blockchain.",
+				"standard": {
+					"name": "Standard",
+					"description": "Can use the payment service.",
+					"manager": {
+						"name": "Manager",
+						"description": "- Create or update wallet group.\n- When you join the payment ticket as a buyer, you can accept documents after the seller requests you to review it."
+					},
+					"operator": {
+						"name": "Operator",
+						"description": "- Can view or manage payment tickets."
+					}
+				},
+				"fs_client": {
+					"name": "Fiat Service Client",
+					"description": "Can use Fiat Service.\nHow Fiat Service Works:\nUpon payment release, crypto payment funds will be transferred to the service provider's wallet and held until settlement. Post settlement, funds (excluding service fees) will be converted to fiat and transferred to the Seller’s bank account.",
+					"proxy_agent": {
+						"name": "Proxy Agent",
+						"description": "Can act as a seller on behalf of other users. However, they can only perform substitute actions on payment tickets and cannot perform any other operations."
+					}
+				}
+			},
+			"bec": {
+				"name": "DT Boueki Cloud",
+				"description": "Who: for STANDAGE, lead concierges, sub concierges, and sellers who have a contract.\nGoal: manage trade relationships and related CRM data.",
+				"main_concierge": {
+					"name": "Main Concierge",
+					"description": "The role allows to assign the company users to have `main_concierge.admin` user role.\nIt is expected for STANDAGE Inc. or companies managing projects independently from STANDAGE to have this role.\nRefer notes on the user role as well.",
+					"admin": {
+						"name": "Admin",
+						"description": "The role can create project and can be assigned as lead concierge of a project -- who is assignee and from the same company as that of who created the project.\nOnce assigned as lead concierge, the user can post messages in Main chat and can have edit permission on items in the project. In order to have access to Management page, please have `standage.admin` role as well."
+					}
+				},
+				"sub_concierge": {
+					"name": "Sub Concierge",
+					"description": "The role allows to assign the company users to have `bec_sub_concierge_admin` user role.\nIt is expected for External concierge partner who supports seller's international trade with lead concierge to have this role.\nRefer notes on the user role as well.",
+					"admin": {
+						"name": "Admin",
+						"description": "The role can be assigned as concierge of a project -- who is assignee and not from lead concierge company.\nOnce assigned as concierge, the user can post messages in Main chat and can have edit permission on items in the project -- but cannot view Order page and Management page.\nUsers from the concierge's company cannot have view permission on the project unless they are assigned to the project."
+					}
+				},
+				"supplier": {
+					"name": "Supplier",
+					"description": "The role allows to assign the company users to have `supplier.admin` user role.\nIt is expected for seller who will be supported by lead concierge in developing international trade to have this role.\nRefer notes on the user role as well.",
+					"admin": {
+						"name": "Admin",
+						"description": "The role can be assigned as seller of a project.\nOnce assigned as seller, the user can post messages in Main chat and can have edit permission on items in the project -- but cannot view Management page.\nAll products created in the project are owned by the seller company."
+					}
+				},
+				"standage": {
+					"name": "Standage",
+					"description": "The role allows to assign the company users to have `standage.admin` user role.\nIt is expected only for STANDAGE Inc. to have this role.\nRefer notes on the user role as well.",
+					"admin": {
+						"name": "Admin",
+						"description": "Only this role can have access to Dashboard page and Management page. Additionally, only this role can obtain candidates of project members to be assigned -- who can be from different companies not joined to the project yet (e.g. sellers or concierges).\nIn order to be assigned as lead concierge of a project, please have `main_concierge.admin` role as well."
+					}
+				}
+			},
+			"elema": {
+				"name": "Elematec app",
+				"description": "Who: for Elematec employees and their partners.\nGoal: Automatically issue quotes needed by Elematec sales, or have the logistics team create and share them manually.",
+				"elematec": {
+					"name": "Elematec",
+					"description": "This role allows the user role of `requester` or `responder` to be assigned to users belonging to the same company.\nBasically, this role is dedicated to the elematec currently in use, so only a limited number of members will be able to set up this role in the production environment.\nAlso, it is not intended to be set up in conjunction with the `partner` role, so only one of the two may be set up.",
+					"requester": {
+						"name": "Requester",
+						"description": "This role is assigned to sales members at elematec company.\nThe sales member can request an automated quote or a manual quote to be generated by the responder based on the cargo and other information on the route in question."
+					},
+					"responder": {
+						"name": "Responder",
+						"description": "This role is assigned to a member of Elematec's Logistics Department.\nThe Logistics Department member can create a quote by filling in each item of the quote in response to a manual quote request.\nIn addition, the Logistics Department can create a request for quotation for multiple partner companies when the information is not sufficient for the Logistics Department alone.\nIt is then possible to create a quotation by combining quotations published by partner."
+					}
+				},
+				"partner": {
+					"name": "Partner",
+					"description": "This role allows you to assign a user role named `partner` to users who belong to the same company.\nBasically, this role is exclusive to elematec, which is currently in use, and requires the addition of a record to elematec's parnter table, so it is not currently possible to assign this role to a standage employee in a production environment.\n※If this role is assigned and a record is also added to the parnter table, it would appear as a candidate in the UI for the partner selection list.\nAlso, it is not intended to be used in conjunction with the elematec role in a single company, so only one or the other will be set up.",
+					"partner": {
+						"name": "Partner",
+						"description": "This role is assigned to forwarder firms and others that have a cooperative relationship with elematec.\nWhen a responder requests a quote, the partner can create a quote and share it with the responder.\nPartners cannot request quotes or view quotes from other partners.\nThey can only view quote requests created for their own company and quotes created by their own company.\nThis role can only be assigned to the partner company that is using it at this time, and STANDAGE employees will not be able to use this role."
+					}
+				}
+			},
+			"sup": {
+				"name": "Support"
+			}
+		}
+	},
+	"status": {
+		"filter": {
+			"title": "Status",
+			"heading": "Status Filter",
+			"exclude": {
+				"name": "Exclude",
+				"label_disabled": "Exclude Disabled"
+			}
+		}
+	},
+	"join": {
+		"filter": {
+			"title": "Join Company Date",
+			"heading": "Join Company Date Filter",
+			"from_date": "From",
+			"to_date": "To",
+			"since": "since",
+			"until": "until",
+			"on": "on"
+		}
+	},
+	"warning": {
+		"standage_company_name": "You have selected a company name similar to Standage. There should only be one Standage company. If you are certain that you need a company with a similar name, please check this box to proceed.",
+		"like_some_existing_companies": "It looks like some existing companies may already exist, please check",
+		"like_some_existing_users": "It looks like some matching existing users may already exist, please check",
+		"company_short_name_rule": "Should only contains lowercase letters (a-z), hyphens (-), and underscores (_).",
+		"company_short_name_unique": "Short name already taken, the name must be unique, please check",
+		"user_disabled_at": "This user has been disabled. Please check the details.",
+		"user_disabled_at_time": "This user will be disabled starting from {{time}}. Please check the details.",
+		"user_disabled_by_company": "This user's company has been disabled. Please check the details.",
+		"user_disabled_by_company_time": "This user's company will be disabled as of {{time}}. Please check the details.",
+		"company_disabled_at": "This company has been disabled. Please check the details.",
+		"company_disabled_at_time": "This company will be disabled starting from {{time}}. Please check the details.",
+		"confirm_modal": {
+			"user_disabled_at_time_description": "From {{time}}, this user will not be able to log in. Are you sure?",
+			"company_disabled_at_time_description": "From {{time}}, all users of this company will not be able to log in. Are you sure?"
+		}
+	},
+	"errors": {
+		"status": {
+			"400": {
+				"title": "400 ERROR (Bad Request)",
+				"content": "Your request is invalid. Please check your input."
+			},
+			"401": {
+				"title": "401 ERROR (Unauthorized)",
+				"content": "Authentication is required. Please log in."
+			},
+			"403": {
+				"title": "403 ERROR (Forbidden)",
+				"content": "You do not have permission to access this resource."
+			},
+			"404": {
+				"title": "404 ERROR (Not Found)",
+				"content": "The requested page could not be found."
+			},
+			"405": {
+				"title": "405 ERROR (Method Not Allowed)",
+				"content": "This action is not supported."
+			},
+			"500": {
+				"title": "500 ERROR (Internal Server Error)",
+				"content": "An internal server error occurred. Please try again later."
+			},
+			"502": {
+				"title": "502 ERROR (Bad Gateway)",
+				"content": "Received an invalid response from the server. Please try again later."
+			},
+			"503": {
+				"title": "503 ERROR (Service Unavailable)",
+				"content": "The service is temporarily unavailable. Please try again later."
+			},
+			"504": {
+				"title": "504 ERROR (Gateway Timeout)",
+				"content": "The service is temporarily unavailable. Please try again later."
+			},
+			"410": {
+				"title": "410 ERROR (Gone)",
+				"content": "The requested resource is no longer available."
+			},
+			"411": {
+				"title": "411 ERROR (Length Required)",
+				"content": "Content length must be specified for this request."
+			}
+		}
+	},
+	"link": {
+		"here": "here"
+	},
+	"system_notices": {
+		"new_notice": "New Notice",
+		"schedule_maintenance": "Schedule Maintenance",
+		"duration": "Duration",
+		"start_time": "Start Time",
+		"choice_of_app": "App",
+		"priority": "Priority",
+		"notice_message": "Message",
+		"event_type": "Type",
+		"sender": "Sender",
+		"triggered_by": "Triggered By",
+		"scheduled_for": "Scheduled for",
+		"minutes": "minutes",
+		"created_date_time": "Created date time",
+		"edit_warning_low": "This option will send the notice via in-app notification only.\n\nNo email will be sent. You can update or delete the notice at any time after it is published.",
+		"edit_warning_medium": "This option will send the notice via both in-app notification and email.\n\n⚠️ An email will be sent immediately when the notice is first published. This email cannot be edited or undone. You may still update or delete the notice afterward, but the email content will remain unchanged.",
+		"edit_warning_high": "This option will send the notice via both in-app notification and email, with highest priority.\n\n⚠️ An email will be sent immediately upon first publication and cannot be changed or retracted. You may still update or delete the notice after publishing.\n\n🚨 This message will be delivered to all users, even those who have previously unsubscribed from notifications.",
+		"validation": {
+			"required": "This field is required",
+			"duration_int": "Duration must be an integer greater than or equal to 1"
+		}
+	},
+	"form_shell": {
+		"edit_locked": "You can edit after the other user finishes editing",
+		"request_edit_btn": "Request to end editing"
+	}
+}

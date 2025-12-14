@@ -1,0 +1,920 @@
+{
+	"common": {
+		"login": "ログイン",
+		"language": "言語",
+		"menu_user": "ユーザーメニュー",
+		"menu_logout": "ログアウト",
+		"cancel": "キャンセル",
+		"create": "作成",
+		"confirm": "確認",
+		"warning": "警告",
+		"edit": "編集",
+		"loading_more": "読み込み中…",
+		"load_more": "さらに読み込む…",
+		"search": {
+			"filter": "フィルター",
+			"selected": "選択:",
+			"none": "なし",
+			"no_result": "一致する検索結果がありません。",
+			"try_adjusting": "検索パラメータとフィルタリングオプションを調整して再検索してください。"
+		},
+		"preview": "プレビュー",
+		"draft": "下書き",
+		"released": "公開済み",
+		"created_date": "作成日",
+		"last_updated_date": "最終更新日",
+		"status": "ステータス",
+		"placeholder_select": "選択してください...",
+		"and": "と",
+		"btn_submit": "追加",
+		"btn_back": "戻る"
+	},
+	"layout": {
+		"main": {
+			"sidebar": {
+				"dashboard": "ダッシュボード",
+				"companies": "企業",
+				"users": "ユーザー",
+				"ticket": "サポートチケット",
+				"article": "サポート記事",
+				"system_notices": "システム通知",
+				"sub_menu": {
+					"ticket_list": "チケット一覧",
+					"ticket_new": "チケット作成",
+					"article_list": "記事一覧",
+					"article_new": "記事作成",
+					"maintenance": "メンテナンス",
+					"other_notices": "その他通知"
+				}
+			}
+		}
+	},
+	"dashboard": {
+		"common": {
+			"title": "ダッシュボード"
+		}
+	},
+	"country": {
+		"common": {
+			"label": "国"
+		}
+	},
+	"companies": {
+		"common": {
+			"title": "企業",
+			"reset": "リセット",
+			"refresh": "リフレッシュ",
+			"forwarding": "フォワーディング",
+			"payment": "ペイメント",
+			"boueki_cloud": "貿易クラウド",
+			"authentication": "認証",
+			"internal": "内部",
+			"add_filter": "フィルターを追加",
+			"company_settings": "企業設定",
+			"errors": {
+				"company_name_required": "企業名を入力してください",
+				"company_name_latin": "英数字のみ使用できます",
+				"furigana_name_required": "フリガナを入力してください",
+				"postal_code_required": "郵便番号を入力してください",
+				"state_required": "都道府県を入力してください",
+				"city_required": "市区町村を入力してください",
+				"address_required": "住所を入力してください",
+				"phone_number_invalid": "電話番号が無効です",
+				"country_required": "国を入力してください",
+				"company_short_name_invalid": "略称が無効です",
+				"industry_required": "業界を入力してください",
+				"size_required": "企業規模を入力してください",
+				"qualified_invoice_num_jp_invalid": "適格請求書発行事業者番号が無効です。"
+			}
+		},
+		"filter": {
+			"heading": "企業で絞り込む",
+			"name": "企業名で検索"
+		},
+		"list": {
+			"title": "企業",
+			"add": "企業を追加",
+			"table": {
+				"name": "企業名",
+				"native_name": "現地表記名",
+				"short_name": "略称",
+				"updated_at": "最終更新日"
+			}
+		},
+		"add": {
+			"title": "企業追加",
+			"information": "企業情報",
+			"form": {
+				"name": "企業名",
+				"short_name": "略称",
+				"size": "企業規模",
+				"industry": "業界",
+				"country": "国",
+				"address": "企業住所",
+				"postal_code": "郵便番号",
+				"state": "都道府県",
+				"city": "市区町村",
+				"address1": "住所1"
+			},
+			"btn_add": "企業を追加"
+		},
+		"general_info": {
+			"title": "基本情報",
+			"desc": "企業に関する基本情報",
+			"logo": "企業ロゴ",
+			"company_name": "企業名",
+			"short_name": "略称",
+			"native_name": "現地表記名",
+			"furigana_name": "フリガナ",
+			"address": "企業住所",
+			"country": "国",
+			"phone_number": "電話番号",
+			"website": "企業ウェブサイト",
+			"disabled_at": "無効化日時"
+		},
+		"company_details": {
+			"title": "企業詳細",
+			"desc": "企業に関する詳細情報",
+			"industry": "業界",
+			"size": "企業規模",
+			"company_capitalization": "資本金",
+			"corporate_number": "法人番号",
+			"japan_specific": "日本特有",
+			"qualified_invoice_issuer_number": "適格請求書発行事業者番号"
+		},
+		"forwarding": {
+			"title": "DTG フォワーディング",
+			"desc": "DTG フォワーディングに関する設定",
+			"publicly_shown": "/digitradで公開する",
+			"insurance_type": "保険の種類"
+		},
+		"bank_account": {
+			"title": "銀行口座",
+			"desc": "銀行口座情報は{{company}}社にのみ表示されます",
+			"add_bank_account": "銀行口座を追加",
+			"bank_information": "銀行情報",
+			"bank": "銀行",
+			"bank_name": "銀行名",
+			"bank_code": "銀行コード",
+			"branch_information": "支店情報",
+			"branch": "支店",
+			"branch_name": "支店名",
+			"branch_code": "支店コード",
+			"account_information": "口座情報",
+			"account_holder_name": "口座名義",
+			"account_holder_name_kana": "口座名義（カナ）",
+			"account_holder_name_kanji": "口座名義（漢字）",
+			"account_number": "口座番号",
+			"account_type": "口座種別",
+			"account_type_options": {
+				"futsuu": "普通",
+				"touza": "当座"
+			},
+			"last_updated_at": "最終更新日時",
+			"please_choose_country": "国を選択してください",
+			"please_choose_bank_account_type": "口座種別を選択してください",
+			"please_enter_bank_name": "銀行名を入力してください",
+			"please_enter_bank_code_local": "銀行コードを入力してください",
+			"please_enter_branch_name": "支店名を入力してください",
+			"please_enter_branch_code_local": "支店コードを入力してください",
+			"please_enter_account_number": "口座番号を入力してください",
+			"please_enter_account_holder_name_kana": "口座名義（カナ）を入力してください",
+			"please_enter_account_holder_name_kana_only": "有効なカナ文字のみ入力してください",
+			"please_enter_account_holder_name_kanji": "口座名義（漢字）を入力してください",
+			"please_enter_account_holder_name_kanji_only": "有効な漢字のみ入力してください",
+			"country_invalid": "国が無効です",
+			"bank_account_type_invalid": "口座種別が無効です",
+			"bank_name_invalid": "銀行名が無効です",
+			"bank_code_local_invalid": "銀行コードが無効です",
+			"branch_name_invalid": "支店名が無効です",
+			"branch_code_local_invalid": "支店コードが無効です",
+			"account_number_invalid": "口座番号が無効です",
+			"account_holder_name_kana_invalid": "口座名義（カナ）が無効です",
+			"account_holder_name_kanji_invalid": "口座名義（漢字）が無効です"
+		}
+	},
+	"users": {
+		"common": {
+			"user_list": "ユーザー一覧",
+			"title": "ユーザー",
+			"errors": {
+				"lang_required": "言語を選択してください。",
+				"email_existed": "このメールアドレスは既に存在します",
+				"email_valid": "メールアドレスが無効です",
+				"first_name_required": "名を入力してください",
+				"last_name_required": "姓を入力してください",
+				"latin_characters": "英数字のみ使用できます",
+				"email_required": "メールアドレスを入力してください",
+				"phone_number_required": "電話番号を入力してください",
+				"phone_number_invalid": "電話番号が無効です",
+				"password_required": "パスワードを入力してください",
+				"password_min_length": "パスワードは6文字以上で入力してください",
+				"password_reenter_required": "パスワードを再入力してください",
+				"password_confirm_invalid": "パスワードが一致しません"
+			},
+			"user_settings": "ユーザー設定"
+		},
+		"filter": {
+			"name": "名前で検索",
+			"email": "メールで検索"
+		},
+		"add": {
+			"form": {
+				"title": "ユーザー作成",
+				"login_information": "ログイン情報",
+				"first_name": "名",
+				"last_name": "姓",
+				"email": "メール",
+				"phone": "電話",
+				"password": "パスワード",
+				"password_confirm": "パスワード（確認）",
+				"user_information": "ユーザー情報",
+				"last_name_native": "姓（現地表記）",
+				"first_name_native": "名（現地表記）",
+				"last_name_furigana": "姓（フリガナ）",
+				"first_name_furigana": "名（フリガナ）",
+				"timezone": "タイムゾーン",
+				"country": "国",
+				"language": "言語",
+				"company": "企業"
+			},
+			"btn_add": "ユーザーを追加"
+		},
+		"list": {
+			"title": "チケット一覧",
+			"create": "チケット作成",
+			"table": {
+				"first_name": "名前",
+				"last_name": "姓",
+				"email": "メール",
+				"company_name": "企業",
+				"joined_company_at": "追加日",
+				"last_login": "最終ログイン",
+				"last_updated_at": "最終更新日"
+			}
+		},
+		"basic_setting": {
+			"title": "基本設定",
+			"sub_title": "個人情報",
+			"desc": "ユーザーに関する基本情報",
+			"avatar": "アバター",
+			"name": "名前",
+			"first_name": "名",
+			"last_name": "姓",
+			"first_name_native": "名（現地表記）",
+			"last_name_native": "姓（現地表記）",
+			"first_name_furigana": "名（フリガナ）",
+			"last_name_furigana": "姓（フリガナ）",
+			"email": "メール",
+			"phone_number": "電話番号",
+			"location": "所在地",
+			"timezone": "タイムゾーン",
+			"language": "言語",
+			"disabled_at": "無効化日時"
+		},
+		"company_setting": {
+			"title": "企業",
+			"desc": "企業設定",
+			"company_name": "会社名",
+			"short_name": "略称",
+			"company_address": "会社住所",
+			"phone_number": "電話番号",
+			"company_website": "会社ウェブサイト"
+		}
+	},
+	"ticket": {
+		"common": {
+			"title": "サポートチケット",
+			"error_loading_ticket": "エラーが発生しました。チケットを読み込めませんでした。",
+			"back_to_list": "一覧に戻る",
+			"follow_up": "フォローアップ",
+			"btn": {
+				"cancel": "キャンセル",
+				"create": "作成",
+				"done": "完了",
+				"add": "追加",
+				"update": "更新",
+				"stop_following": "フォロー解除"
+			}
+		},
+		"message": {
+			"error": {
+				"empty": "メッセージを入力してください。",
+				"post_length": "投稿の文字数が多すぎます（{{messageLength}}/{{maxCharacters}}文字）。{{excessCharacters}}文字削除してください。",
+				"attachment_count": "添付ファイルが多すぎます（{{attachmentCount}}/{{maxAttachments}}）。{{excessAttachments}}個のファイルを削除してください。",
+				"attachment_size": "添付ファイルの合計サイズが大きすぎます（{{totalFileSize}}/{{maxFileSize}}）。{{excessSize}}を削除してください。",
+				"file_selector_attachment_count": "{{attachmentCount}}/{{maxAttachments}} → {{excessAttachments}}ファイルを削除してください。",
+				"file_selector_attachment_size": "{{totalFileSize}}/{{maxFileSize}} → {{excessSize}}を削除してください。"
+			},
+			"confirm": {
+				"stop_following": "このチケットのフォローをやめますか？"
+			}
+		},
+		"list": {
+			"title": "チケット一覧",
+			"create": "チケット作成",
+			"table": {
+				"ticket_id": "チケット ID",
+				"requester": "依頼者",
+				"project": "プロジェクト",
+				"ticket_type": "チケットタイプ",
+				"title": "タイトル",
+				"priority": "優先度",
+				"status": "ステータス",
+				"assignee": "担当者",
+				"follow_up_date": "フォローアップ日",
+				"lastMessageMainChatTs": "最終チャット日時",
+				"lastMessageStandageChatTs": "最終社内チャット日時",
+				"last_message_main_chat_ts": "最終チャット日時",
+				"last_message_standage_chat_ts": "最終社内チャット日時"
+			}
+		},
+		"filter": {
+			"all": "すべて選択する",
+			"header": {
+				"status": "ステータスで絞り込む",
+				"project": "プロジェクトで絞り込む",
+				"ticket_type": "チケットタイプで絞り込む",
+				"priority": "優先度で絞り込む",
+				"assignee": "担当者で絞り込む",
+				"requester": "依頼者で絞り込む",
+				"other_members": "その他メンバーのフィルター"
+			},
+			"title": {
+				"status": "ステータス",
+				"project": "プロジェクト",
+				"ticket_type": "チケットタイプ",
+				"priority": "優先度",
+				"assignee": "担当者",
+				"requester": "依頼者",
+				"other_members": "その他メンバー"
+			},
+			"options": {
+				"ticket_id": "チケットID",
+				"title": "タイトル"
+			},
+			"user_search_placeholder": "メールもしくは名前で検索",
+			"search_placeholder": "検索",
+			"filter_placeholder": "フィルター",
+			"participating_label": "参加のみ",
+			"invalid_ticket_id": "正しい形式で入力してください(8文字の半角英数字)",
+			"status_not_closed": "未完了",
+			"no_result": "検索結果が見つかりませんでした。",
+			"no_result_message": "フィルター条件を変更して再度お試しください。"
+		},
+		"add": {
+			"title": "チケット作成",
+			"browse_files": "ファイルを参照",
+			"assign_to_self": "自分を割り当てる",
+			"warning": {
+				"title": "注意",
+				"msg": "送信したメッセージや添付ファイルはメインチャットに投稿され、チャット内の関係者に表示されます。機密情報や個人情報の記載にはご注意ください。"
+			},
+			"btn": {
+				"select_requester": "依頼者選択",
+				"change_requester": "依頼者変更"
+			},
+			"form": {
+				"title": {
+					"title": "タイトル",
+					"placeholder": "タイトルを入力してください",
+					"validation": {
+						"required": "タイトルを入力してください",
+						"max_length": "タイトルは255文字以内で入力してください。"
+					}
+				},
+				"requester": {
+					"validation": {
+						"required": "依頼者を選択してください。",
+						"invalid": "依頼者が誤っています。確認してください。"
+					}
+				},
+				"initial_message": {
+					"title": "メッセージ",
+					"placeholder": "問題または要件に関連する説明を入力してください。\nファイルをドラッグ＆ドロップするか、クリップアイコンをクリックしてファイルを選択してアップロードしてください。ファイルの合計サイズは20MBを超えないようにしてください。"
+				},
+				"project": {
+					"title": "プロジェクト",
+					"placeholder": "該当のプロジェクトを選択してください"
+				},
+				"ticket_type": {
+					"title": "チケットタイプ",
+					"placeholder": "チケットタイプを選択してください",
+					"validation": {
+						"invalid": "チケットタイプが誤っています。確認してください。"
+					}
+				},
+				"priority": {
+					"title": "優先度",
+					"placeholder": "優先度を選択してください"
+				},
+				"memo": {
+					"validation": {
+						"max_length": "メモは20000文字以内で入力してください。"
+					}
+				}
+			}
+		},
+		"ticket_detail": {
+			"tab_right": {
+				"tab_external_chat": "外部チャット",
+				"tab_internal_chat": "内部チャット",
+				"tab_details": "詳細",
+				"tab_change_log": "変更履歴",
+				"page_title_read_mode": "チケット詳細",
+				"page_title_edit_mode": "チケット編集",
+				"title": "タイトル",
+				"status": "ステータス",
+				"ticket_type": "チケットタイプ",
+				"project": "プロジェクト",
+				"priority": "優先度"
+			},
+			"tab_left": {
+				"ticket": "チケット",
+				"ticket_title_placeholder": "タイトルが未設定です。設定をお願いします",
+				"project": "プロジェクト",
+				"ticket_type": "チケットタイプ",
+				"opened": "オープン",
+				"closed": "クローズ",
+				"priority": "優先度",
+				"follow_up": "フォローアップ予定日時 ",
+				"memo_and_follow_up": "メモとフォローアップ日時",
+				"memo": "メモ",
+				"overdue": {
+					"overdue_by": "期限超過: {{time}} {{unit}}",
+					"hours": "時間",
+					"minutes": " 分",
+					"days": " 日",
+					"weeks": " 週間",
+					"week": " 週"
+				},
+				"follow_up_date": {
+					"now": "今",
+					"in": "あと {{time}}",
+					"tomorrow_at": "明日 {{time}}",
+					"custom": "カスタム..."
+				},
+				"assign_member": {
+					"requester": "依頼者",
+					"assignee": "担当者",
+					"otherMembers": "その他のメンバー",
+					"unassigned": "未割り当て",
+					"allocation": "割当",
+					"assign_to_self": "自分に割り当てる",
+					"change_to_self": "自分に変更する",
+					"remove_membership": "メンバーから外す",
+					"add_more": "追加する",
+					"update": "更新する",
+					"update_main_member": "メインメンバーを更新する",
+					"confirm": "確認",
+					"do_you_want_to_remove_member": "このメンバーをチケットから外しますか？",
+					"btn_remove_member": "メンバーから外す",
+					"btn_cancel": "取り消し"
+				}
+			},
+			"ticket_modal": {
+				"assign_member": {
+					"header": {
+						"unassigned": "未割り当て",
+						"assign_user": "ユーザーを割り当てます",
+						"add_member": {
+							"title": "メンバーを追加する",
+							"description": "チケットを担当するメンバーを追加します"
+						},
+						"select_requester": {
+							"title": "依頼者を選択する",
+							"description": "チケットの依頼者を選択します"
+						},
+						"assignee": {
+							"title": "担当者を変更する",
+							"description": "チケットの担当者を変更します"
+						},
+						"requester": {
+							"title": "依頼者を変更する",
+							"description": "チケットの依頼者を変更します"
+						},
+						"otherMembers": {
+							"title": "その他のメンバーを変更する",
+							"description": "チケットのその他のメンバーを変更します"
+						}
+					},
+					"body": {
+						"no_user": "検索に一致するユーザは見つかりませんでした",
+						"no_pic_user": "担当者ユーザーがチケットに追加されていません。\nサイドバーより担当者を追加してください。",
+						"search_placeholder": "メール、もしくは名前で検索"
+					},
+					"footer": {
+						"btnOk": "設定する"
+					}
+				},
+				"confirm_modal": {
+					"close_ticket_title": "未計画としてチケットをクローズする",
+					"close_ticket_description": "このチケットをクローズしますか？",
+					"confirm_unsaved_changes_title": "未保存の変更",
+					"confirm_unsaved_changes_description": "変更を保存せずに移動しますか？"
+				}
+			},
+			"title": "サポートチケット",
+			"change_log": {
+				"title": "変更履歴"
+			}
+		}
+	},
+	"article": {
+		"common": {
+			"title": "記事一覧",
+			"article_id": "記事 ID:",
+			"btn_save": "保存",
+			"btn_cancel": "キャンセル",
+			"btn_proceed": "続行",
+			"btn_release": "公開",
+			"btn_draft": "下書きに変換",
+			"btn_save_draft": "下書きとして保存",
+			"help_markdown": "マークダウン記法のヘルプ"
+		},
+		"list": {
+			"title": "記事一覧",
+			"create": "記事を作成",
+			"article_id": "記事ID",
+			"article_title": "タイトル",
+			"lang": "言語",
+			"tags": "タグ",
+			"created_at": "作成日",
+			"add_en": "英語を追加",
+			"add_ja": "日本語を追加",
+			"switch_en": "英語に切り替える",
+			"switch_ja": "日本語に切り替える"
+		},
+		"add": {
+			"title": "記事作成",
+			"form": {
+				"title": {
+					"title": "タイトル",
+					"placeholder": "タイトルを入力してください",
+					"validation": {
+						"required": "タイトルを入力してください。",
+						"max": "タイトルは100文字以内で入力してください。"
+					}
+				},
+				"content": {
+					"title": "執筆",
+					"placeholder": "記事の内容を入力してください",
+					"validation": {
+						"required": "記事の内容を入力してください。"
+					}
+				}
+			},
+			"setting": {
+				"title": "設定",
+				"language": {
+					"title": "言語",
+					"placeholder": "言語を選択してください",
+					"validation": {
+						"required": "言語を選択してください。"
+					}
+				},
+				"tag": {
+					"title": "タグ",
+					"label": "タグ選択",
+					"placeholder": "タグを選択してください",
+					"explanation": "１.タグを入力し、「Enter」キーを押して新しいタグ（英語）を追加するか、既存のタグを選択してください。\n２.警告アイコンが表示されているタグは、指定した言語のバージョンがないことを示しています。コンテンツをクリックすると全ての言語の登録が可能です。\n3.タグのコンテンツをクリックするとタグの編集が可能です。",
+					"validation": {
+						"invalid": "タグは無効です。確認してください。",
+						"min": "タグを1つ以上選択してください。",
+						"max_length": "タグは50文字以内で入力してください。",
+						"alphanumeric_space": "タグ(英語)は半角英数字、半角スペースのみを入力してください。"
+					}
+				}
+			}
+		},
+		"edit": {
+			"title": "記事編集"
+		},
+		"edit_tag": {
+			"name": "タグ名(英語)",
+			"description": "タグの説明(英語)",
+			"form": {
+				"header": {
+					"language": "言語",
+					"name": "タグ名",
+					"description": "説明"
+				},
+				"name": {
+					"placeholder": "タグ名を入力してください"
+				},
+				"description": {
+					"placeholder": "説明を入力してください"
+				}
+			},
+			"validation": {
+				"name": {
+					"required": "タグ名を入力してください。",
+					"max_length": "タグ名は50文字以内で入力してください。",
+					"alphanumeric_space": "タグ名(英語)は半角英数字、半角スペースのみを入力してください。",
+					"duplicate": "タグ名が重複しています。 別のタグ名を入力してください。"
+				},
+				"description": {
+					"max_length": "説明は100文字以内で入力してください。",
+					"alphanumeric_space": "説明(英語)半角英数字、半角スペースのみを入力してください。",
+					"required_name": "説明のみで登録できません。タグ名を入力してください。"
+				}
+			}
+		},
+		"change_language": {
+			"add_new_version": "{{language}} バージョンを追加しますか?",
+			"switch_language": "{{language}} バージョンに変更しますか?",
+			"warning": "注意",
+			"warning_message": "続行する前に、変更が保存されていることを確認してください。"
+		},
+		"new": {
+			"title": "記事作成"
+		}
+	},
+	"role": {
+		"common": {
+			"title": "ロール",
+			"hint": "ユーザーロールに関連する設定",
+			"granted": "付与",
+			"company_role": "会社ロール",
+			"user_role": "ユーザーロール",
+			"role_filter": "ロールで絞り込む",
+			"not_yet_assigned_to_company": "このユーザーはまだ会社に割り当てられていないため、ロールを持つことができません。",
+			"role_cannot_be_granted": "会社に対応する会社ロールがないため、このロールをユーザーに付与できません。",
+			"no_user_roles_assigned": "このユーザーにはまだロールが割り当てられていません。この行にカーソルを合わせてクリックするとロールを割り当てることができます。",
+			"no_company_roles_assigned": "この会社にはまだロールが割り当てられていません。この行にカーソルを合わせてクリックするとロールを割り当てることができます。"
+		},
+		"service": {
+			"all": {
+				"name": "全アプリ"
+			},
+			"admin": {
+				"name": "アドミンポータル",
+				"description": "対象者：すべてのDIGITRADユーザー向け。\n \n目的：ユーザー自身の個人情報、会社情報、および自社の他のユーザーを管理する。"
+			},
+			"auth": {
+				"standard": {
+					"name": "一般企業",
+					"description": "このロールは銀行口座に関連する機能を管理するために使用されます。中には管理者ロールと一般ユーザーロールがあります。管理者は銀行口座を追加・編集する権限を持つ一方で、一般ユーザーはそれらを閲覧することしかできません。",
+					"admin": {
+						"name": "管理者",
+						"description": "自社銀行口座およびユーザーを管理する"
+					},
+					"standard": {
+						"name": "一般ユーザー",
+						"description": "自社の銀行口座の閲覧"
+					}
+				}
+			},
+			"int": {
+				"name": "社内ポータル",
+				"description": "対象者：STANDAGE社員、または限定的にアクセスを許可された契約者のみ。\n \n目的：すべてのユーザーおよび会社のDIGITRADアカウントを管理し、サポートセンターのチケットと記事を作成および管理し、アプリケーションのメンテナンスモードを管理し、システム通知を送信する。",
+				"admin": {
+					"name": "管理者",
+					"description": "このロールには、社内ポータルの機能を使用するための上位レベルの管理権限が含まれています。",
+					"admin": {
+						"name": "管理者",
+						"description": "社内ポータルですべての機能を使用できます。"
+					},
+					"fe_tech_support": {
+						"name": "FE エンジニア",
+						"description": "チケットタイプが請求書／契約であるチケットを除き、すべてのチケットを閲覧し参加できます。"
+					},
+					"infra_admin": {
+						"name": "インフラ",
+						"description": "- メンテナンスの管理\n- その他の通知の管理"
+					},
+					"cs_admin": {
+						"name": "カスタマーサービス",
+						"description": "その他の通知を管理する"
+					},
+					"be_tech_support": {
+						"name": "BE エンジニア",
+						"description": "- チケットタイプが請求書／契約であるチケットを除き、すべてのチケットを閲覧し参加できます。\n- すべてのリクエストでテレメトリーデータを参照できます。"
+					}
+				}
+			},
+			"fwd": {
+				"name": "DT フォワーディング",
+				"description": "対象者：匿名の訪問者、またはアクセスを許可されたフォワーダーと荷主。\n \n目的：輸送レートの管理、簡易見積もり検索、フォワーダーに対して見積もりやブッキングを依頼",
+				"forwarder": {
+					"name": "フォワーダー",
+					"description": "このロールが設定されると、会社はフォワーダーとして扱われ、荷主が見積を依頼する際の候補として表示されます。会社アカウント作成時に登録された\"ショートネーム\"を使用して、会社専用ページのリンクが有効になります。",
+					"standard": {
+						"name": "レスポンダー",
+						"description": "- 簡易見積で利用する各レートのデータインポートが可能\n- リクエスターからの依頼に対してアサインが可能\n- 作成した見積ファイルをアップロードし、提出が可能\n- ブッキング依頼を受けた際、ブッキング情報の保存・共有が可能\n- 自社レートを用いた簡易見積検索が可能"
+					}
+				},
+				"standard": {
+					"name": "シッパー",
+					"description": "このロールが設定されると、会社は荷主として扱われ、会社ユーザーにリクエスターロールを割り当てられるようになります。\n見積依頼を作成できるようになります。",
+					"standard": {
+						"name": "リクエスター",
+						"description": "- 簡易見積の検索と比較が可能\n- フォワーダーを指定して見積依頼を作成可能\n- 指定したフォワーダーのレスポンダーとチャットで連絡をとり、見積を選択しブッキング可能"
+					}
+				}
+			},
+			"pmt": {
+				"name": "DT ペイメント",
+				"description": "対象者: アクセスを許可されたバイヤーとセラー向け。\n \n目的: ブロックチェーン上で貿易取引を決済する決済プロジェクトの管理",
+				"standard": {
+					"name": "スタンダード",
+					"description": "ペイメントサービスを利用できます。",
+					"manager": {
+						"name": "マネージャー",
+						"description": "- ウォレットグループの作成および編集が可能\n- バイヤーとして参加しているチケットにおいて、セラーが文書のレビューを依頼した後、文書を承認することができます。"
+					},
+					"operator": {
+						"name": "オペレーター",
+						"description": "- 全てのペイメントチケットを閲覧および管理することができます。"
+					}
+				},
+				"fs_client": {
+					"name": "フィアットサービスクライアント",
+					"description": "フィアットサービスをご利用いただけます。\nフィアットサービスの仕組み:\nペイメントがリリースされた後、ステーブルコインの支払い資金はサービスプロバイダーのウォレットに送金され、決済完了まで保留されます。決済完了後、資金（サービス手数料を除く）は法定通貨に換金され、売り手の銀行口座に送金されます。",
+					"proxy_agent": {
+						"name": "代理エージェント",
+						"description": "他のユーザーに代わって売り手として行動できます。ただし、支払いチケットに関する代行操作のみ実行可能であり、その他の操作は一切行えません。"
+					}
+				}
+			},
+			"bec": {
+				"name": "貿易クラウド",
+				"description": "対象者: STANDAGE、及び契約しているリードコンシェルジュ・サブコンシェルジュ・セラー向け。\n \n目的: 貿易取引関係と関連するCRMデータを管理する。",
+				"main_concierge": {
+					"name": "メインコンシェルジュ",
+					"description": "このロールにより、会社のユーザーに「main_concierge.admin」ユーザーロールを割り当てることができます。このロールは、STANDAGE Inc.やSTANDAGEから独立してプロジェクトを管理する会社が持つことが想定されています。ユーザーロールに関する説明も参照してください。",
+					"admin": {
+						"name": "管理者",
+						"description": "このロールにより、プロジェクトを作成することができ、また、プロジェクトにリードコンシェルジュ (プロジェクト作成者と同じ会社の担当者)としてアサインされることができます。\nリードコンシェルジュとしてアサインされると、プロジェクト内のアイテムを編集できるようになり、メインチャット内でやり取りすることもできます。マネジメントページにアクセスするには「standage.admin」も持つようにしてください。"
+					}
+				},
+				"sub_concierge": {
+					"name": "サブコンシェルジュ",
+					"description": "このロールにより、会社のユーザーに「sub_concierge.admin」ロールを割り当てることができます。このロールは、リードコンシェルジュと協力してセラーの貿易をサポートする外部のコンシェルジュパートナーが持つことが想定されています。ユーザーロールに関する説明も参照してください。",
+					"admin": {
+						"name": "管理者",
+						"description": "このロールにより、プロジェクトにコンシェルジュ (リードコンシェルジュの会社には所属しない担当者) としてアサインされることができます。\nコンシェルジュとしてアサインされると、プロジェクト内のアイテムを編集できるようになり、メインチャット内でやり取りすることもできます。ただし、受発注ページやマネジメントページにアクセスすることはできません。\nまた、自分と同じ会社のユーザーがコンシェルジュとして参加しているプロジェクトであっても、自分が参加していない限り閲覧することはできません。"
+					}
+				},
+				"supplier": {
+					"name": "サプライヤー",
+					"description": "このロールにより、会社のユーザーに「bec_supplier_admin」ユーザーロールを割り当てることができます。このロールは、リードコンシェルジュのサポートを受けて貿易を行うセラーが持つことが想定されています。ユーザーロールに関する説明も参照してください。",
+					"admin": {
+						"name": "管理者",
+						"description": "このロールにより、プロジェクトにセラーとしてアサインされることができます。\nセラーとしてアサインされると、プロジェクト内のアイテムを編集できるようになり、メインチャット内でやり取りすることもできます。ただし、マネジメントページにアクセスすることはできません。\nプロジェクト内で作成された商品は全てそのセラーの会社に所有されます。"
+					}
+				},
+				"standage": {
+					"name": "スタンデージ",
+					"description": "このロールにより、会社のユーザーに「standage.admin」ユーザーロールを割り当てることができます。このロールはSTANDAGE Inc.のみが持つことが想定されています。ユーザーロールに関する説明も参照してください。",
+					"admin": {
+						"name": "管理者",
+						"description": "このロールによってのみ、ダッシュボードページとマネジメントページへのアクセスを持つことができます。また、このロールによってのみ、プロジェクトにまだ参加していない会社のユーザー (例：セラーやコンシェルジュ)をプロジェクトメンバーの候補として取得することができます。\nプロジェクトにリードコンシェルジュとしてアサインされるには「main_concierge.admin」ロールも持つようにしてください。"
+					}
+				}
+			},
+			"elema": {
+				"name": "エレマテックアプリ",
+				"description": "対象者：エレマテックの従業員とそのパートナー向け。\n \n目的：エレマテックの営業部門に必要とされる見積の自動作成、及び物流部門によるその見積の手動作成・共有",
+				"elematec": {
+					"name": "エレマテック",
+					"description": "このロールにより、同じ会社に属するユーザーに「リクエスター」または「レスポンダー」のユーザーロールを割り当てることができます。基本的に、このロールは現在使用されているエレマテック専用であるため、本番環境でこのロールを設定できるメンバーは限られています。また、「パートナー」ロールと組み合わせて設定することは意図されていないため、どちらか一方のみを設定できます。",
+					"requester": {
+						"name": "リクエスター",
+						"description": "このロールはエレマテックの営業担当者に割り当てられます。\n営業担当者は、貨物や該当ルートに関する他の情報に基づいて自動見積や手動見積を生成するようにレスポンダーに依頼できます。"
+					},
+					"responder": {
+						"name": "レスポンダー",
+						"description": "このロールはエレマテックの物流部門のメンバーに割り当てられます。\n物流部門のメンバーは、手動の見積依頼に応じて見積の各項目を記入して見積依頼を作成できます。さらに、物流部門だけでは情報が不十分な場合、物流部門は複数のパートナー会社に見積依頼を作成できます。\nその後、パートナーが公開した見積と組み合わせて見積を作成することが可能です。"
+					}
+				},
+				"partner": {
+					"name": "パートナー",
+					"description": "このロールにより、同じ会社に所属するユーザーに「パートナー」ユーザーロールを割り当てることができます。\n基本的に、このロールは現在それを使用しているエレマテック専用であり、またエレマテックのパートナーテーブルにレコードを追加する必要があるため、本番環境でこのロールをSTANDAGEの従業員に割り当てることはできません。\n※ もしこのロールが割り当てられパートナーテーブルにレコードが追加された場合、パートナー選択リストのUIで候補として表示されます。また、単一の会社がエレマテックロールと併用することは想定していないため、どちらか一方のみが設定されます。",
+					"partner": {
+						"name": "パートナー",
+						"description": "このロールはエレマテックと協力関係にあるフォワーダー会社などに割り当てられます。\nレスポンダーが見積を依頼すると、パートナーは見積を作成しレスポンダーと共有できます。\nパートナーは見積を依頼したり、他のパートナーからの見積を閲覧したりすることはできません。\nこのロールは、現時点ではこれを使用しているパートナー会社にのみ割り当てることができ、STANDAGEの従業員はこれを使用することはできません。"
+					}
+				}
+			},
+			"sup": {
+				"name": "サポート"
+			}
+		}
+	},
+	"status": {
+		"filter": {
+			"title": "ステータス",
+			"heading": "ステータスで絞り込む",
+			"exclude": {
+				"name": "除外",
+				"label_disabled": "無効項目を除外する"
+			}
+		}
+	},
+	"join": {
+		"filter": {
+			"title": "追加日",
+			"heading": "追加日で絞り込む",
+			"from_date": "開始日",
+			"to_date": "終了日",
+			"since": "以降",
+			"until": "以前",
+			"on": "指定日"
+		}
+	},
+	"warning": {
+		"standage_company_name": "似た名前の企業は「スタンデージ社」のみであるべきです。スタンデージ社に類似する会社名を選択されました。本当に類似した名前が必要な場合は、このボックスにチェックを入れて続行してください。",
+		"like_some_existing_companies": "既存の企業がすでに存在する可能性があります。ご確認ください。",
+		"like_some_existing_users": "同じ名前のユーザーが既に存在する可能性があります。ご確認ください。",
+		"company_short_name_rule": "小文字（a-z）、ハイフン（-）、アンダースコア（_）のみを使用できます。",
+		"company_short_name_unique": "この略称はすでに使用されています。一意の名前を指定してください。",
+		"user_disabled_at": "このユーザーは無効化されています。詳細を確認してください。",
+		"user_disabled_at_time": "このユーザーは{{time}}から無効化されます。詳細を確認してください。",
+		"user_disabled_by_company": "このユーザーの所属する会社は無効化されています。詳細を確認してください。",
+		"user_disabled_by_company_time": "このユーザーの所属する会社は{{time}}から無効化されます。詳細を確認してください。",
+		"company_disabled_at": "この会社は無効化されています。詳細を確認してください。",
+		"company_disabled_at_time": "この会社は{{time}}から無効化されます。詳細を確認してください。",
+		"confirm_modal": {
+			"user_disabled_at_time_description": "{{time}}以降、このユーザーはログインできなくなります。本当によろしいですか？",
+			"company_disabled_at_time_description": "{{time}}以降、この会社のすべてのユーザーはログインできなくなります。本当によろしいですか？"
+		}
+	},
+	"errors": {
+		"status": {
+			"400": {
+				"title": "400 エラー (不正なリクエスト)",
+				"content": "リクエストが無効です。入力内容を確認してください。"
+			},
+			"401": {
+				"title": "401 エラー（認証されていません）",
+				"content": "認証が必要です。ログインしてください。"
+			},
+			"403": {
+				"title": "403 エラー（禁止されています）",
+				"content": "このリソースにアクセスする権限がありません。"
+			},
+			"404": {
+				"title": "404 エラー（見つかりません）",
+				"content": "リクエストされたページが見つかりませんでした。"
+			},
+			"405": {
+				"title": "405 エラー（許可されていないメソッド）",
+				"content": "この操作はサポートされていません。"
+			},
+			"500": {
+				"title": "500 エラー（サーバ内部エラー）",
+				"content": "サーバ内部でエラーが発生しました。しばらくしてから再度お試しください。"
+			},
+			"502": {
+				"title": "502 エラー（不正なゲートウェイ）",
+				"content": "サーバから無効な応答を受信しました。しばらくしてから再度お試しください。"
+			},
+			"503": {
+				"title": "503 エラー（サービス利用不可）",
+				"content": "サービスは一時的に利用できません。しばらくしてから再度お試しください。"
+			},
+			"504": {
+				"title": "504 エラー（ゲートウェイタイムアウト）",
+				"content": "サービスは一時的に利用できません。しばらくしてから再度お試しください。"
+			},
+			"410": {
+				"title": "410 エラー (消滅)",
+				"content": "要求されたリソースは利用できなくなりました。"
+			},
+			"411": {
+				"title": "411 エラー (長さが必要)",
+				"content": "このリクエストにはコンテンツの長さを指定する必要があります。"
+			}
+		}
+	},
+	"link": {
+		"here": "こちら"
+	},
+	"system_notices": {
+		"new_notice": "スケジュール通知",
+		"schedule_maintenance": "メンテナンス予定",
+		"duration": "期間",
+		"start_time": "開始時刻",
+		"choice_of_app": "アプリ",
+		"priority": "優先度",
+		"notice_message": "メッセージ",
+		"event_type": "種別",
+		"sender": "送信者",
+		"triggered_by": "トリガー",
+		"scheduled_for": "スケジュール日時",
+		"minutes": "分",
+		"created_date_time": "作成日時",
+		"edit_warning_low": "このオプションを選択すると、通知はアプリ内通知のみで送信されます。\n\nメールは送信されません。公開後も通知の更新や削除が可能です。",
+		"edit_warning_medium": "このオプションを選択すると、通知はアプリ内通知とメールの両方で送信されます。\n\n⚠️ 通知が初めて公開された際、メールが即時送信されます。このメールは編集や取り消しができません。その後も通知の更新や削除は可能ですが、メール内容は変更されません。",
+		"edit_warning_high": "このオプションを選択すると、通知はアプリ内通知とメールの両方で、最優先で送信されます。\n\n⚠️ 初回公開時にメールが即時送信され、変更や取り消しはできません。公開後も通知の更新や削除は可能です。\n\n🚨 このメッセージは、通知の配信を停止しているユーザーにも送信されます。",
+		"validation": {
+			"required": "この項目は必須です",
+			"duration_int": "期間は1以上の整数で入力してください"
+		}
+	},
+	"form_shell": {
+		"edit_locked": "このフォームは現在、他のユーザーによって編集中です。",
+		"request_edit_btn": "編集をリクエストする"
+	}
+}
